@@ -58,8 +58,8 @@ Use this checklist to give an existing website a consistent design, reuse compon
 
 ### Examples to explore
 
-- [Primer Primitives](https://github.com/primer/primitives/tree/main/src/tokens) provides examples of token organization and themes.
-- [Adobe Spectrum Design Data](https://github.com/adobe/spectrum-design-data) publishes design tokens and component data. Its [Spectrum 2 Token Visualizer](https://opensource.adobe.com/spectrum-design-data/s2-visualizer/) offers a visual way to explore tokens.
+- Primer provides examples of [base color tokens](https://github.com/primer/primitives/tree/main/src/tokens/base/color), [functional and theme tokens](https://github.com/primer/primitives/tree/main/src/tokens/functional), and [token authoring guidance for agents](https://github.com/primer/primitives/blob/main/contributor-docs/agents/token-authoring.md).
+- Adobe Spectrum publishes a [color palette token file](https://github.com/adobe/spectrum-design-data/blob/main/packages/tokens/src/color-palette.json) and [interactive token tools](https://opensource.adobe.com/spectrum-design-data/tools/) for inspecting values and relationships.
 - [Primer Stylelint configuration](https://github.com/primer/stylelint-config) is an example of a shared CSS lint configuration. Check its rules against your project's requirements before adopting it.
 
 ## 5. Build and document reusable components
