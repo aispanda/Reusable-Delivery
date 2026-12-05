@@ -49,7 +49,7 @@ Use this checklist to give an existing website a consistent design, reuse compon
 ## 4. Define and validate design tokens
 
 - [ ] Store tokens in version control using DTCG JSON. Keep raw values in a primitive file and their purposes in a semantic file. For example, a page background token can point to a palette color.
-- [ ] Name primitive colors by hue and scale (e.g. `slate-900`), and other primitives by their scale or family (e.g. `space.4` or `font.sans`). Reserve UI roles such as `text-muted`, `accent`, and `section` for semantic tokens. Declare `$type` once per group when the tokens share a type. Check the files against the [DTCG 2025.10 format](https://www.designtokens.org/tr/2025.10/format/) and verify that aliases resolve.
+- [ ] Name primitive colors by hue and scale (e.g. `color.slate.900`), and other primitives by their scale or family (e.g. `space.4` or `font.sans`). Reserve UI roles such as `text.muted`, `accent.primary`, and `surface.section` for semantic tokens. Declare `$type` once per group when the tokens share a type. Check the files against the [DTCG 2025.10 format](https://www.designtokens.org/tr/2025.10/format/) and verify that aliases resolve.
 - [ ] Build the initial set from the agreed design. Keep decorative dividers, control boundaries, and focus indicators distinct where they serve different purposes.
 - [ ] Run a small compiler pilot. Terrazzo is one option for generating CSS variables. Verify that both files load together, references resolve, and the resulting variables have the intended values.
 - [ ] Measure contrast against the actual rendered backgrounds. For WCAG 2.2 AA, require at least 4.5:1 for normal text and 3:1 for large text under [text contrast](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html). Require 3:1 against adjacent colors for visual cues needed to identify controls or their states, including custom focus indicators where applicable, under [non-text contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast.html). Add theme overrides when the project needs more than one theme.
@@ -60,7 +60,7 @@ Use this checklist to give an existing website a consistent design, reuse compon
 
 - [ ] Start with the most frequently repeated patterns. For each one, capture its purpose, inputs, variants, interaction states, mobile behavior, and accessibility requirements.
 - [ ] Record the rules in `AGENTS.md` or the contributor guide. Require component styles to consume semantic variables. Document where to change values and how to add a missing token.
-- [ ] Add a required CI lint check using Stylelint or the project's equivalent. Fail on hard-coded hex colors, raw spacing lengths, or direct primitive references in component styles. Scope the check to authored component styles and document any exceptions. Verify that CI accepts compliant examples and fails one example for each forbidden pattern.
+- [ ] Add a required CI lint check using Stylelint or the project's equivalent. Fail on hard-coded color literals (hex, `rgb`, `hsl`, `oklch`, named colors), raw spacing lengths, or direct primitive references in component styles. Scope the check to authored component styles and document any exceptions. Verify that CI accepts compliant examples and fails one example for each forbidden pattern.
 - [ ] Preview components in Storybook or the project's equivalent. Test relevant states, keyboard use, focus, and narrow layouts. If components will be shared across projects, publish a version and verify it in a second project.
 
 **Done when:** The components have working examples, documented usage, and evidence of the required checks.
@@ -77,7 +77,7 @@ Use this checklist to give an existing website a consistent design, reuse compon
 
 - [ ] Compare each route with its baseline. Check content, links, files, metadata, and key interactions. Save desktop and mobile visual diffs. Record explicit reviewer sign-off for each accepted difference.
 - [ ] Attach an automated link and redirect report, an axe accessibility scan or equivalent, and a Playwright interaction report or equivalent. Verify navigation, forms, search, filters, and download or copy actions where present. Record manual keyboard and screen reader checks, contrast results, and page performance comparisons. Require working links, expected redirects, and passing interaction checks. Resolve confirmed accessibility failures before release.
-- [ ] Record any accepted differences and resolve defects that would prevent release.
+- [ ] Resolve all release-blocking defects and confirm every accepted visual or behavioral difference has reviewer sign-off.
 
 **Done when:** The route inventory links to verification results, and the release criteria are met.
 
