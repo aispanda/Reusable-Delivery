@@ -42,6 +42,7 @@ Each tile opens its template. [framework.md](framework.md) explains the process,
 | --- | --- |
 | **Start a project** | Fill the [project brief](templates/01-project-brief.md), then follow [Use it on a project](#use-it-on-a-project). |
 | **Start with existing components** | [Choose a UI pattern](choose-a-ui-pattern.md) by task and open its working source. Use the [reuse guide](reuse-existing-components.md) for the component inventory, Astro setup and verification. |
+| **Localize a website** | Follow the [website localization playbook](website-localization-playbook.md) for content inventory, translation, validation and handoff. |
 | **Test components** | Pick the static HTML or React route in the [testing starter](testing/README.md). |
 | **See the examples** | Open the [showroom](showroom/index.html), the kit's front page built and checked with the kit itself, or run the examples as shown in [Run the examples locally](#run-the-examples-locally). |
 
